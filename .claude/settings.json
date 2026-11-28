@@ -48,15 +48,6 @@
       "mcp__codebase-memory-mcp__manage_adr",
       "mcp__codebase-memory-mcp__index_repository"
     ],
-    "ask": [
-      "Bash(make vm-revert)",
-      "Bash(make vm-all-clean)",
-      "Bash(make vm-snapshot)",
-      "Bash(python3 dev/vm/vmtest.py revert:*)",
-      "Bash(python3 dev/vm/vmtest.py snapshot:*)",
-      "Bash(git commit:*)",
-      "Bash(git push:*)"
-    ],
     "deny": [
       "Read(./dev/vm/.ssh/**)",
       "Read(./dev/vm/vm.conf)",
